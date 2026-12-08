@@ -13,6 +13,8 @@
 @import url("https://zabuzard.github.io/FreewarStyles/modules/weapon_durability.css");
 @import url("https://zabuzard.github.io/FreewarStyles/modules/map_secure_locations.css");
 @import url("https://zabuzard.github.io/FreewarStyles/modules/map_job_npcs.css");
+@import url("https://zabuzard.github.io/FreewarStyles/modules/job_hints.css");
+
 
 
 /* Freewar.de StyleSheet Cold Moonfire v1.0 - (C) 2020 - Aenderungen vorbehalten
@@ -32,9 +34,16 @@ p 					{ margin: 0px; padding: 0px; }
 body 				{ background-color: #3d3d3D; margin: 0px; }
 
 /* table */
-table 				{ border:0px; border-collapse: collapse; }
+table {
+    border: 0px;
+    border-collapse: collapse;
+}
+
 /* cellspacing & cellpadding & border = 0 no longer needed */
-td 					{ padding:0px; margin:0px; }
+td {
+    padding: 0px;
+    margin: 0px;
+}
 
 /* scrollbars */
 /* body, textarea 		{ scrollbar-base-color:#BBBBBB; scrollbar-3dlight-color:#FFFFFF; scrollbar-arrow-color:#007F9F; scrollbar-darkshadow-color:#999999; scrollbar-face-color:#D5D5D5; scrollbar-highlight-color:#FFFFFF; scrollbar-shadow-color:#636363; scrollbar-track-color:#F5F5F5; } */
@@ -338,7 +347,7 @@ img[src$="fastview.gif"],img[src$="close.gif"],img[src$="fadenkreuz.gif"]{
 
 
 a[href="?finish=1"]{font-size:12px}
-
+    
 
 /* ==========================================
    JOB HINTS MODULE (integrated directly)
