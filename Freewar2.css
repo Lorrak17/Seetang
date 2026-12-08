@@ -604,19 +604,20 @@ img[src$="fastview.gif"],img[src$="close.gif"],img[src$="fadenkreuz.gif"]{
 #listrow_char_mission:has(a[title="Die Tischdecke Teil 2"])::after { content: "Nutze rote Tischdecke an Delos - Hütte (65/90)."; }
     
 
+/* Chaos Freewar – Job-Hints unterhalb der Navigationslinks */
+
 #listrow_char_mission {
-    display: block !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important;
 }
 
 #listrow_char_mission::after {
-    content: "TEST – JOB-HINT";
-    display: block !important;
-    clear: both !important;
+    flex: 0 0 100% !important;
     width: 100% !important;
-    color: white !important;
-    background: red !important;
-    padding: 8px !important;
     box-sizing: border-box !important;
+    margin: 12px 2px !important;
+    min-width: 100% !important;
 }
 
 
