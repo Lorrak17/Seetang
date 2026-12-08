@@ -8,11 +8,11 @@
 
 @import url('./style/save.css') ;
 
-
-
-
-
-
+@import url("https://zabuzard.github.io/FreewarStyles/modules/highlight_shop_selling.css");
+@import url("https://zabuzard.github.io/FreewarStyles/modules/map_dungeon_entrances.css");
+@import url("https://zabuzard.github.io/FreewarStyles/modules/weapon_durability.css");
+@import url("https://zabuzard.github.io/FreewarStyles/modules/map_secure_locations.css");
+@import url("https://zabuzard.github.io/FreewarStyles/modules/map_job_npcs.css");
 
 
 /* Freewar.de StyleSheet Cold Moonfire v1.0 - (C) 2020 - Aenderungen vorbehalten
